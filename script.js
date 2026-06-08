@@ -1,13 +1,4 @@
 /* =========================
-SCRIPT.JS
-FINAL CLEAN BUSINESS VERSION
-LOCAL IMAGES
-CINEMATIC UI
-CONFETTI
-NO BROKEN LINKS
-========================= */
-
-/* =========================
 ALPHABET DATA
 ========================= */
 
